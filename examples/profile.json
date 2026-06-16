@@ -1,0 +1,12 @@
+{
+  "skills": ["Python", "OpenClaw", "n8n", "Make.com", "voice agent QA", "AI evaluation", "rubric design", "video workflow QA", "data annotation"],
+  "projects": [
+    "OpenClaw-style local agent deployment with document staging and handoff documentation",
+    "Voice agent appointment scheduling QA with intake, consent, and handoff checks",
+    "Lightworks video task rubric for whip-pan motion blur transitions",
+    "Repo-based model response evaluation with file, command, test, and rationale evidence"
+  ],
+  "experience": [
+    "AI automation specialist and model evaluator working on public-safe AI evaluation workflows"
+  ]
+}
